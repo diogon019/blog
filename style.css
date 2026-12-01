@@ -1,0 +1,72 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333333;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+a {
+    color: #4f46e5;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 8px;
+}
+a:hover {
+    text-decoration: underline;
+    color: #312e81;
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color: #d1d5db;
+    margin: 20px 0;
+}
+h1 {
+    color: #1e1b4b;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+h2 {
+    color: #312e81;
+    margin-top: 30px;
+}
+
+/* Efeito .tamanho aplicado */
+img {
+    width: 150px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    margin: 15px 0;
+    transition: 0.5s;
+}
+img:hover {
+    width: 250px;
+    height: 250px;
+}
+
+table {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    background-color: #ffffff;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+}
+td {
+    padding: 14px 18px;
+    text-align: left;
+    border-bottom: 1px solid #eeeeee;
+}
+td:first-child {
+    font-weight: bold;
+    color: #4f46e5;
+    white-space: nowrap;
+}
+tr:last-child td {
+    border-bottom: none;
+}

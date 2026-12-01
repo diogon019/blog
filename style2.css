@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f9f9f9;
+    color: #222222;
+    max-width: 720px;
+    margin: 40px auto;
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+/* Menu do topo */
+nav {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Efeito .cor aplicado */
+a {
+    background-color: darkmagenta;
+    color: white;
+    padding: 15px;
+    border: none;
+    text-decoration: none;
+    margin: 0 6px;
+    display: inline-block;
+    transition: 1s;
+}
+
+a:hover {
+    background-color: darkviolet;
+    text-decoration: none;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #dddddd;
+    margin: 25px 0;
+}
+
+/* Título e introdução */
+h1 {
+    font-size: 28px;
+    color: #111111;
+    margin-bottom: 10px;
+}
+
+p {
+    color: #444444;
+    margin-bottom: 20px;
+}
+
+/* Seções (Planos Profissionais / Pessoais) */
+h2 {
+    font-size: 20px;
+    color: #1d4ed8;
+    margin-top: 35px;
+    margin-bottom: 15px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #dddddd;
+}
+
+h3, h4 {
+    font-size: 16px;
+    color: #333333;
+    margin-top: 22px;
+    margin-bottom: 10px;
+}
+
+/* Listas naturais, sem caixas e sombras exageradas */
+ul {
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+li {
+    margin-bottom: 12px;
+}
+
+li strong, li b {
+    color: #111111;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    font-size: 14px;
+    color: #666666;
+    margin-top: 40px;
+}
